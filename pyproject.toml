@@ -18,3 +18,6 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["deerflow_extension_agent_teams"]
+
+[tool.pytest.ini_options]
+pythonpath = ["../host/backend"]
