@@ -1,6 +1,6 @@
 [project]
 name = "deerflow-extension-agent-teams"
-version = "0.1.0"
+version = "0.1.1"
 description = "Peer collaboration between full DeerFlow Custom Agents"
 requires-python = ">=3.12"
 license = "MIT"
